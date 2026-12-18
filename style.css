@@ -1,0 +1,13 @@
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:1000px;font-family:Verdana,sans-serif;line-height:1.6;background:#fbfcf7;color:#1d2a1f}
+header img{display:block;width:100%}
+nav{display:flex;flex-wrap:wrap;background:#f2b829}
+nav a{flex:1;text-align:center;padding:12px;color:#1d2a1f;text-decoration:none;font-weight:bold}
+nav a:hover,nav a[aria-current]{background:#8c2f1b;color:#fff}
+main{padding:24px;min-height:320px}
+h1,h2,h3{font-family:Georgia,serif;color:#1f5c3a}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{border:2px solid #1f5c3a;border-radius:8px;padding:12px;text-align:center}
+.card img{width:120px;border-radius:50%}
+address{font-style:normal}
+footer{background:#1f5c3a;color:#fff;text-align:center;padding:14px}
